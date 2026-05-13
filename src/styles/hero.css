@@ -1,0 +1,12 @@
+/* Hero Animation Styles */
+.hero-animation-wrapper {
+  overflow: hidden !important;
+}
+
+canvas {
+  overflow: hidden !important;
+}
+
+.hero-section {
+  overflow: hidden !important;
+}
